@@ -1,0 +1,21 @@
+{
+  "name": "node-react-app",
+  "version": "1.0.0",
+  "description": "A full-stack application using Node.js and React.",
+  "main": "server/src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/src/index.js",
+    "client": "npm start --prefix client",
+    "server": "nodemon server/src/index.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^6.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
